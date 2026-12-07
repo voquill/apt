@@ -1,5 +1,5 @@
 Package: voquill-desktop-dev
-Version: 0.0.662
+Version: 0.0.663
 Architecture: amd64
 Installed-Size: 102479
 Maintainer: you
@@ -8,11 +8,11 @@ Conflicts: voquill-gpu-dev
 Replaces: voquill-gpu-dev
 Priority: optional
 Section: utils
-Filename: pool/main/v/voquill-desktop-dev/voquill-desktop-dev_0.0.662_amd64.deb
-Size: 26284838
-SHA256: b03909f04ddb37c1ae63989da463d0674527661661bcc5a6afaccbc2da1b93da
-SHA1: d5c8a5a3db0a1826c5941f97e2f1d4cc0ad1c805
-MD5sum: 0daf38cd75fd51e83ce2ef70274ff669
+Filename: pool/main/v/voquill-desktop-dev/voquill-desktop-dev_0.0.663_amd64.deb
+Size: 26282698
+SHA256: 508ed65fbd29016fd45a6d0b9e006c8a48b43914e3d4becfba211ac898300a3a
+SHA1: 911d66d7ee6d4fbfd2b3a285429e79dda7c2f1bd
+MD5sum: 126e75d976408d602296051fab5b3d6e
 Description: AI voice dictation
  (none)
 
