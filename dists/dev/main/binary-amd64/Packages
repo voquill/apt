@@ -1,18 +1,18 @@
 Package: voquill-desktop-dev
-Version: 0.0.661
+Version: 0.0.662
 Architecture: amd64
-Installed-Size: 102401
+Installed-Size: 102479
 Maintainer: you
 Depends: libxdo3, xdotool, libvulkan1, libgtk-layer-shell0, wtype, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
 Conflicts: voquill-gpu-dev
 Replaces: voquill-gpu-dev
 Priority: optional
 Section: utils
-Filename: pool/main/v/voquill-desktop-dev/voquill-desktop-dev_0.0.661_amd64.deb
-Size: 26264066
-SHA256: ea92797b1f6f5fc025a873c2817fd584408596df485c755ba9f2dcc426798a00
-SHA1: 75ada8d98179790998898d9e4d112db36c510413
-MD5sum: a0113eae14e573827ebbf69b5449be0f
+Filename: pool/main/v/voquill-desktop-dev/voquill-desktop-dev_0.0.662_amd64.deb
+Size: 26284838
+SHA256: b03909f04ddb37c1ae63989da463d0674527661661bcc5a6afaccbc2da1b93da
+SHA1: d5c8a5a3db0a1826c5941f97e2f1d4cc0ad1c805
+MD5sum: 0daf38cd75fd51e83ce2ef70274ff669
 Description: AI voice dictation
  (none)
 
